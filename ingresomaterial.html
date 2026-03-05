@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso Materiales</title>
+    <link rel="stylesheet" href="css/materiales.css">
+</head>
+<body>
+    
+    <div>
+        <h3>Ingreso de material</h3>
+        <table>
+            <tr>
+                <th>Concepto</th>
+                <th>Valor</th>
+            </tr>
+            <tr>
+                <td>Nombre del recurso</td>
+                <td><input type="text" id="nombreRecurso"></td>
+            </tr>
+            <tr>
+                <td>Descripción del recurso</td>
+                <td><input type="text" id="descRecurso"></td>
+            </tr>
+            <tr>
+                <td>Tipo de material</td>
+                <td>
+                    <select name="tipoMaterial" id="tipoMaterial">
+                        <option value="Video">Video</option>
+                        <option value="Imagen">Imagen</option>
+                        <option value="Libro">Libro</option>
+                        <option value="Juego">Juego</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Link</td>
+                <td><input type="text" id="link" placeholder="Ingrese el link del material"></td>
+            </tr>
+            <tr>
+                <td><button onclick="agregarRecurso()">Agregar Recurso</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <script src="js/materiales.js"></script>
+</body>
+</html>
